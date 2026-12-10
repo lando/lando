@@ -46,7 +46,7 @@ jobs:
           - pantheon:pantheon
           - php:php
           - phpmyadmin:phpmyadmin
-          - platformsh:platformsh
+          - platformsh:upsun
           - postgres:postgres
           - python:python
           - redis:redis
@@ -55,6 +55,7 @@ jobs:
           - solr:solr
           - symfony:symfony
           - tomcat:tomcat
+          - upsun:upsun
           - varnish:varnish
           - wordpress:wordpress
 

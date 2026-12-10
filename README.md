@@ -41,7 +41,7 @@ Lando is and always will be FREE and OPEN SOURCE. As such it relies on generous 
 [LEMP](https://docs.lando.dev/lemp/) |
 [MEAN](https://docs.lando.dev/mean/) |
 [Pantheon](https://docs.lando.dev/pantheon/) |
-[Platform.sh](https://docs.lando.dev/platformsh/) |
+[Upsun](https://docs.lando.dev/upsun/) |
 [WordPress](https://docs.lando.dev/wordpress/)
 
 ### Services
