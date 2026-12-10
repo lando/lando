@@ -122,10 +122,6 @@
 	path = plugins/phpmyadmin
 	url = git@github.com:lando/phpmyadmin.git
 	branch = main
-[submodule "plugins/platformsh"]
-	path = plugins/platformsh
-	url = git@github.com:lando/platformsh.git
-	branch = main
 [submodule "plugins/postgres"]
 	path = plugins/postgres
 	url = git@github.com:lando/postgres.git
@@ -153,6 +149,10 @@
 [submodule "plugins/tomcat"]
 	path = plugins/tomcat
 	url = git@github.com:lando/tomcat.git
+	branch = main
+[submodule "plugins/upsun"]
+	path = plugins/upsun
+	url = git@github.com:lando/upsun.git
 	branch = main
 [submodule "plugins/varnish"]
 	path = plugins/varnish
